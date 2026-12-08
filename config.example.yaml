@@ -20,7 +20,7 @@ video:
 edit:
   # Font must support Devanagari. Mac ships "Kohinoor Devanagari".
   font: "Kohinoor Devanagari"
-  font_size: 64
+  font_size: 96
   caption_margin_bottom: 420   # px from bottom, keeps text above IG UI
   music_file: ""          # empty = first file in assets/music/, none = no music
   music_volume: 0.12      # 0..1 under the voice
