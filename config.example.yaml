@@ -1,0 +1,32 @@
+# Copy to config.yaml (gitignored) and edit. Secrets go in .env, not here.
+
+voice:
+  provider: edge          # edge (free) | elevenlabs (paid, needs flags.use_elevenlabs)
+  name: hi-IN-MadhurNeural   # male. Female: hi-IN-SwaraNeural
+  rate: "-8%"             # slower = calmer storytelling
+  pitch: "-2Hz"
+
+captions:
+  max_words_per_line: 4   # short chunks read better on a phone
+
+video:
+  width: 1080
+  height: 1920
+  fps: 30
+  min_seconds: 30
+  max_seconds: 60
+  tail_seconds: 1.5       # silence after the last word before the video ends
+
+edit:
+  # Font must support Devanagari. Mac ships "Kohinoor Devanagari".
+  font: "Kohinoor Devanagari"
+  font_size: 64
+  caption_margin_bottom: 420   # px from bottom, keeps text above IG UI
+  music_file: ""          # empty = first file in assets/music/, none = no music
+  music_volume: 0.12      # 0..1 under the voice
+  ffmpeg_bin: ffmpeg      # full path if ffmpeg-full is keg-only
+
+flags:
+  use_elevenlabs: false   # paid
+  use_ai_video: false     # paid
+  publish_instagram: false  # v3

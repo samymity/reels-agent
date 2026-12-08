@@ -1,0 +1,10 @@
+# v0
+edge-tts>=7.0,<8
+PyYAML>=6.0
+python-dotenv>=1.0
+
+# Coming in later steps (uncomment when the module lands)
+# openai-whisper      # captions: word-level timestamps
+# requests            # visuals: Pexels API
+# moviepy>=2.0        # edit: overlays/transitions
+# anthropic           # script: story generation

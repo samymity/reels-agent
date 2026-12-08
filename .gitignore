@@ -1,5 +1,39 @@
-# Object file
-*.o
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+config.yaml
+*.pem
+*.key
 
-# Ada Library Information
-*.ali
+# --- Media (never commit) ---
+*.mp3
+*.mp4
+*.wav
+*.m4a
+*.aac
+*.mov
+*.webm
+*.srt
+*.ass
+
+# --- Per-reel generated folders ---
+reels/*/processing/
+reels/*/output/
+
+# --- Music library: only the README is tracked ---
+assets/music/*
+!assets/music/README.md
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# --- OS / editors ---
+.DS_Store
+.idea/
+.vscode/
+*.iml
